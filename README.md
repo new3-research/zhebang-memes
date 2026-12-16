@@ -2,7 +2,7 @@
 
 [按期浏览和跳转视频](catalogue.md) · [白字与蓝字对照](index.tsv) · [复核记录](reviewed.tsv) · [跨期复用线索](reuses.tsv) · [待核对片段](candidates.tsv)
 
-这里收集《新三国》的台词、表情包与名场面。好笑的台词本身就可以收录。它们不进入 Lean 的证据表或定理计数。同一场戏如果还引出了折棒的世界观猜想，可以另外在[理论库](../theories/sources.tsv)独立论证。
+这里收集《新三国》的台词、表情包与名场面。好笑的台词本身就可以收录。它们不进入 Lean 的证据表或定理计数。同一场戏如果还引出了折棒的世界观猜想，可以另外在[理论库](https://github.com/new3-research/zhebang/blob/main/theories/sources.tsv)独立论证。
 
 ## 从台词到梗
 
@@ -12,6 +12,13 @@
 - **龙虎英雄傲苍穹**　[063 期 01:08](https://www.bilibili.com/video/BV1PSPFe5EzT/?t=68) 从“风从虎 云从龙”接到“龙虎英雄傲苍穹”。[01:21](https://www.bilibili.com/video/BV1PSPFe5EzT/?t=81) 折棒叫出“MC刘备”，笑点在押韵和喊麦的节奏。
 
 ## 怎么查
+
+本库由[主仓库](https://github.com/new3-research/zhebang)作为 `memes/` 子模块引入，引用[字幕库](https://github.com/new3-research/zhebang-subtitles)的原文。在线查阅可直接打开[分期目录](catalogue.md)。下文的脚本均在递归克隆后的主仓库根目录运行。
+
+```sh
+git clone --recurse-submodules https://github.com/new3-research/zhebang.git
+cd zhebang
+```
 
 在 GitHub 打开主表即可搜索人物或梗名。也可以从仓库根目录用 Python 3 查询，忽略空格和标点。
 
