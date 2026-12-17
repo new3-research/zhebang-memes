@@ -1,6 +1,6 @@
 # 新三国梗库 · 分期目录
 
-共 225 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
+共 227 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
 
 [查看两轨原文](index.tsv) · [复用线索](reuses.tsv) · [收录规则](README.md)
 
@@ -24,6 +24,7 @@
 | 016 | 今日上天把玉玺授命于主公……恭喜爹可以称帝了 | [02:57](https://www.bilibili.com/video/BV1c6ScYuEZM/?t=177) | [03:50](https://www.bilibili.com/video/BV1c6ScYuEZM/?t=230) | 孙坚刚拿到传国玉玺，孙策就恭喜爹能当皇帝了。别人还在猜这是福是祸，儿子已经把玉玺当成了登基的凭证。 |
 | 023 | 我能做什么？我要把你献给董卓 | [04:54](https://www.bilibili.com/video/BV1vczQYrEPx/?t=294) | [04:49](https://www.bilibili.com/video/BV1vczQYrEPx/?t=289) | 王允先说救大汉全靠女儿，貂蝉刚问自己能做什么，他就说要把她献给董卓。折棒算是看明白了，连环计全靠道德绑架。 |
 | 026 | 吕布啊吕布，莫非你自己都不知道自己有多大的本事吗？ | [10:38](https://www.bilibili.com/video/BV1WHqNY9EWp/?t=638) | [10:42](https://www.bilibili.com/video/BV1WHqNY9EWp/?t=642) | 刚才还称吕布“世间第一英雄吕奉先”，转眼就连名带姓喊了两遍。折棒：“又搁这骂人，新三国这帮人能好好说句话吗？一天到晚他直呼其名。” |
+| 029 | 东面的袁术（东海龙王袁术） | [01:50](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=110) | [02:15](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=135) | 陶谦列举四面觊觎徐州的诸侯，数到“东面的袁术”。折棒问“那徐州的东边它不是海吗？”这么一来，袁术可就成了东海龙王。到第 033 期，连他怎么接管徐州都想好了，派虾兵蟹将去。 |
 | 029 | 称霸之野心如火如荼 | [02:59](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=179) | [03:03](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=183) | 徐州这边要说曹操最有称霸的野心，给野心挑的形容词却是“最为如火如荼”。折棒纳闷，野心也能这样比谁更热闹？ |
 | 029 | 一者为主公悲伤，二者给主公道喜。家父刚刚过世，我何喜之有？ | [11:35](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=695) | [11:49](https://www.bilibili.com/video/BV1QsqfYHE8G/?t=709) | 曹嵩刚死，荀彧就对曹操说既悲伤又要道喜。折棒：“恭喜主公，你爹死了。” |
 | 031 | 一对儿笑面虎，两头乌角鲨 | [08:23](https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=503) | [08:26](https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=506) | 袁绍、袁术合称一对笑面虎，折棒先替袁术退出了。袁绍就罢了，袁术整天一张苦瓜脸，你见他什么时候笑过？ |
@@ -62,6 +63,7 @@
 | 065 | 何谓人主？那就是知错，改错，不认错 | [10:55](https://www.bilibili.com/video/BV1zsPieTEDX/?t=655) | [11:18](https://www.bilibili.com/video/BV1zsPieTEDX/?t=678) | 本来只是在替曹操解释，他知道错了，也会改，就是不肯认。说到最后居然拿这三条给天下人主下了定义。折棒：“这是你从哪位人主身上得出来的结论？” |
 | 065 | 车胄有八万精兵驻防徐州，你就算是八万个馒头，刘备也得啃上半个月 | [18:40](https://www.bilibili.com/video/BV1zsPieTEDX/?t=1120) | [18:51](https://www.bilibili.com/video/BV1zsPieTEDX/?t=1131) | 曹操把八万守军换算成八万个馒头，断定刘备半个月也啃不完。折棒：“但我没想明白他为什么要用馒头做比喻？” |
 | 065 | 不可能，绝对不可能！丞相，完全有可能 | [18:49](https://www.bilibili.com/video/BV1zsPieTEDX/?t=1129) | [18:49](https://www.bilibili.com/video/BV1zsPieTEDX/?t=1129) | 曹操刚拿八万个馒头论证完徐州绝不可能失守，话音刚落，就有人接了个“丞相，完全有可能”。 |
+| 066 | 东海帝王想喝哈吉米 | [00:22](https://www.bilibili.com/video/BV1mx9AYcEKf/?t=22) | [00:30](https://www.bilibili.com/video/BV1mx9AYcEKf/?t=30) | 第 029 期把袁术的地盘排到了东海。第 066 期折棒顺着弹幕的提醒，把称帝和临终讨蜜水也串上了。折棒：“而后来呢，袁术又称帝了，那么袁术就是东海帝王。所以袁术想喝蜜水，就是东海帝王想喝哈吉米，一点问题都没有。” |
 | 066 | 儿与嵇康、孔融都有诗文唱和 | [03:29](https://www.bilibili.com/video/BV1mx9AYcEKf/?t=209) | [04:04](https://www.bilibili.com/video/BV1mx9AYcEKf/?t=244) | 曹植说自己跟孔融、嵇康都有诗文唱和。折棒拿嵇康的出生年份一算，这会儿嵇康才负24岁，连孔融去世时他都还没出生。 |
 | 069 | 日后之险大于今日之险 | [16:43](https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=1003) | [17:03](https://www.bilibili.com/video/BV1WQ9fYDE9g/?t=1023) | 荀彧说现在不取徐州，日后刘备就会偷袭许昌。折棒等着听日后究竟多了什么机会，结果只听见一句“日后之险大于今日之险”。 |
 | 070 | 我这儿正等着他攻打徐州呢 | [07:11](https://www.bilibili.com/video/BV1ph92Y2EZg/?t=431) | [07:13](https://www.bilibili.com/video/BV1ph92Y2EZg/?t=433) | 糜芳替刘备来求援，许攸当面说盼着曹操打徐州，好给自己这边造机会。折棒：“你许攸也挺会说话呀。就新三国这帮人之间交流，难道连句客套话都不说吗？” |
