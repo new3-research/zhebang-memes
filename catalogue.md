@@ -1,6 +1,6 @@
 # 新三国梗库 · 分期目录
 
-共 227 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
+共 225 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
 
 [查看两轨原文](index.tsv) · [复用线索](reuses.tsv) · [收录规则](README.md)
 
@@ -53,7 +53,6 @@
 | 053 | 关张如有不幸，你不是还有我曹操嘛 | [19:43](https://www.bilibili.com/video/BV1bwFXepEz6/?t=1183) | [19:59](https://www.bilibili.com/video/BV1bwFXepEz6/?t=1199) | 刘备担心关张的安危，曹操安慰他，万一兄弟没了，你还有我啊。关羽张飞两个位置，曹操一个人就能补上？ |
 | 056 | 那些庸俗不堪的纲常伦理，早已经不放在心上了 | [20:04](https://www.bilibili.com/video/BV1QVNNeTEEP/?t=1204) | [20:11](https://www.bilibili.com/video/BV1QVNNeTEEP/?t=1211) | 曹操先骂《春秋》胡言乱语，如今又嫌纲常伦理庸俗不堪。折棒把两句连起来听，曹操还真是逮着什么骂什么。 |
 | 057 | 徐州城不愧为中原第一雄关 | [15:23](https://www.bilibili.com/video/BV1tpNDeZEpY/?t=923) | [15:41](https://www.bilibili.com/video/BV1tpNDeZEpY/?t=941) | 新三把徐州叫作一座城，又把这座城封成了关。折棒：“首先，徐州它就不是一座城，它是一个州。” |
-| 058 | 主公喜欢的是已婚少妇，尤其是别人家的媳妇 | [07:49](https://www.bilibili.com/video/BV1xNN6e8EZF/?t=469) | [07:59](https://www.bilibili.com/video/BV1xNN6e8EZF/?t=479) | 曹操喜欢什么样的女子，荀彧连“尤其是别人家的媳妇”都替他补上了。折棒：“你这个王佐之才一天到晚都说啥玩意儿呢？” |
 | 060 | 为朝廷收取了徐州 | [04:06](https://www.bilibili.com/video/BV172AKe2Eio/?t=246) | [04:15](https://www.bilibili.com/video/BV172AKe2Eio/?t=255) | 吕布这个徐州牧本就有朝廷的任命，打下徐州却算替朝廷收回了失地。折棒：“那徐州什么时候不是朝廷的了呀？” |
 | 060 | 丞相不应该仅仅屈尊于丞相之位 | [12:05](https://www.bilibili.com/video/BV172AKe2Eio/?t=725) | [12:18](https://www.bilibili.com/video/BV172AKe2Eio/?t=738) | 一口一个丞相，劝曹操别再屈尊当丞相。折棒：“大哥，曹操坐上丞相之位才一天时间，你这就屈尊了？” |
 | 063 | 风从虎，云从龙，龙虎英雄傲苍穹 | [01:08](https://www.bilibili.com/video/BV1PSPFe5EzT/?t=68) | [01:21](https://www.bilibili.com/video/BV1PSPFe5EzT/?t=81) | 刘备煮酒论英雄，从“风从虎，云从龙”一路押到“傲苍穹”，听着像喊麦。折棒：“这是MC刘备是吧。” |
@@ -106,7 +105,6 @@
 | 109 | 皇叔，刘琦来也 | [25:54](https://www.bilibili.com/video/BV1RWj8zKEbG/?t=1554) | [25:54](https://www.bilibili.com/video/BV1RWj8zKEbG/?t=1554) | 喊着“皇叔”来救刘备的是刘琦，耳边响起的却是关羽的歌，船又像孙坚的。折棒一场戏认出了三拨人。 |
 | 111 | 我一统天下的最后一战 | [04:17](https://www.bilibili.com/video/BV1ctjBziEV1/?t=257) | [04:27](https://www.bilibili.com/video/BV1ctjBziEV1/?t=267) | 曹操把眼前这仗定成一统天下的最后一战。折棒挨个点名，西凉马腾、西川刘璋、汉中张鲁，这几家都不用打了？ |
 | 112 | 这个笼子叫做朝廷。一只笼子关进去三只鸟，岂不是太挤了吗？ | [02:59](https://www.bilibili.com/video/BV1Am7szuES9/?t=179) | [03:30](https://www.bilibili.com/video/BV1Am7szuES9/?t=210) | 鲁肃劝孙权别投曹操，把献帝和刘琮比成笼中鸟。照理再进去一只也得失去自由，鲁肃操心的却是三只鸟住一起太挤。 |
-| 115 | 曹操后宫妻妾十二，其中就有十个曾经是别人的妻妾呀 | [07:32](https://www.bilibili.com/video/BV1MqT4ztE6p/?t=452) | [07:41](https://www.bilibili.com/video/BV1MqT4ztE6p/?t=461) | 说曹操偏爱别人家的妻妾还嫌不够，连后宫十二人里有十个都给数出来了。折棒问编剧，这个爱好在同一集里还要讲几遍？ |
 | 116 | 官渡之战胜负的关键何在？关键在于曹操夜袭乌巢 | [18:27](https://www.bilibili.com/video/BV1TVT2z1Equ/?t=1107) | [18:58](https://www.bilibili.com/video/BV1TVT2z1Equ/?t=1138) | 剧里总结官渡取胜靠夜袭乌巢，折棒记得的却是正面战场上的兵力差距。折棒：“关键难道不是在于曹操出动了7万高达吗？正面就直接打崩了袁绍的70万大军。” |
 | 117 | 估计非死伤过半不可……我领着几十个残兵侥幸逃生，狼狈不堪地回来，再向大都督请罪 | [12:16](https://www.bilibili.com/video/BV1SvTBztEgi/?t=736) | [12:42](https://www.bilibili.com/video/BV1SvTBztEgi/?t=762) | 诸葛亮设想让人家的精骑死伤过半，自己带几十个残兵回去请罪，两人居然聊得直笑。折棒：“就诸葛亮这破计策，别说他什么卧龙了，奶龙都不一定会做得出来吧？” |
 | 120 | 我鲁子敬真的要醉了 | [02:02](https://www.bilibili.com/video/BV1PEM8zwEq3/?t=122) | [02:06](https://www.bilibili.com/video/BV1PEM8zwEq3/?t=126) | 子敬是鲁肃的字。鲁肃拿字自称，前面还加个“我”。他刚说完“我子敬真的是要醉啦”，折棒就照着句式报了遍自己的名号。折棒：“我折棒也真的是要醉了。” |
