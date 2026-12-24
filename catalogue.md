@@ -1,6 +1,6 @@
 # 新三国梗库 · 分期目录
 
-共 225 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
+共 222 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
 
 [查看两轨原文](index.tsv) · [复用线索](reuses.tsv) · [收录规则](README.md)
 
@@ -112,7 +112,7 @@
 | 120 | 有道是曹阿瞒知错改错不认错 | [06:12](https://www.bilibili.com/video/BV1PEM8zwEq3/?t=372) | [06:38](https://www.bilibili.com/video/BV1PEM8zwEq3/?t=398) | 第65期荀彧私下讲过曹操“知错、改错、不认错”，到了第120期诸葛亮张口就来。折棒：“不是，诸葛亮又是怎么听说这句话的？是你和荀彧建立了什么私聊渠道？” |
 | 120 | 我既不能让周瑜杀了孔明 | [11:32](https://www.bilibili.com/video/BV1PEM8zwEq3/?t=692) | [11:44](https://www.bilibili.com/video/BV1PEM8zwEq3/?t=704) | 鲁肃提起自家大都督，直呼周瑜的名，提起对面的诸葛亮，倒亲热地称字叫孔明。折棒：“周瑜他就不配被你称呼字吗？” |
 | 120 | 茶也等你准备好了再喝。那就恭敬不如从命喽 | [18:23](https://www.bilibili.com/video/BV1PEM8zwEq3/?t=1103) | [18:33](https://www.bilibili.com/video/BV1PEM8zwEq3/?t=1113) | 诸葛亮让鲁肃替自己备船备人，茶也得办完事再喝，鲁肃倒像受了款待一样客气。折棒：“这怎么能叫恭敬不如从命呢？恭敬不如从命，这是接受别人好意的时候用的。” |
-| 123 | 心心相印，声息相通 | [13:23](https://www.bilibili.com/video/BV1CxNmzBEkA/?t=803) | [13:32](https://www.bilibili.com/video/BV1CxNmzBEkA/?t=812) | 鲁肃想说周瑜和诸葛亮都能猜透对方的心思，连用“心心相印、声息相通”，听着倒像在说一对恋人。折棒：“你这是在形容周瑜和诸葛亮的关系吗？” |
+| 123 | 心心相印，声息相通 | [13:23](https://www.bilibili.com/video/BV1CxNmzBEkA/?t=803) | [13:32](https://www.bilibili.com/video/BV1CxNmzBEkA/?t=812) | 鲁肃想说周瑜和诸葛亮都能猜透对方的心思，却连用了“心心相印、声息相通”。折棒：“你这是在形容周瑜和诸葛亮的关系吗？” |
 | 126 | 丞相为何发笑？我笑周瑜无谋，诸葛愚蠢 | [09:30](https://www.bilibili.com/video/BV17DKqzvEPf/?t=570) | [09:43](https://www.bilibili.com/video/BV17DKqzvEPf/?t=583) | 曹操说自己笑周瑜无谋、诸葛愚蠢。折棒把“诸葛”那两个字的发音单拎出来一听，怎么成了“猪哥愚蠢”？ |
 | 127 | 周围虽然遍布杀机，在我曹操则最安全 | [03:05](https://www.bilibili.com/video/BV18P3AzqEVP/?t=185) | [03:18](https://www.bilibili.com/video/BV18P3AzqEVP/?t=198) | “在我曹操则最安全”少了几个关键字。折棒琢磨半天，到底是在曹操身边最安全，还是在曹操看来，遍布杀机的地方最安全？ |
 | 127 | 轰他走！我不能走啊，云长 | [19:14](https://www.bilibili.com/video/BV18P3AzqEVP/?t=1154) | [19:28](https://www.bilibili.com/video/BV18P3AzqEVP/?t=1168) | 拦路的关羽要把曹操轰走，逃命的曹操偏喊“我不能走啊，云长”。折棒：“你见过在华容道强行轰着曹操走的关羽吗？” |
@@ -145,7 +145,6 @@
 | 158 | 这江东到底你是主，还是我是主 | [21:58](https://www.bilibili.com/video/BV1j5hzzNEsj/?t=1318) | [22:07](https://www.bilibili.com/video/BV1j5hzzNEsj/?t=1327) | 孙权才是江东之主，周瑜用兵却能自己做主。两人争到最后，孙权居然得向周瑜确认一下，江东到底谁说了算？ |
 | 162 | 能听到百米之外的羽箭之音 | [08:18](https://www.bilibili.com/video/BV1vqYEz1ECi/?t=498) | [08:23](https://www.bilibili.com/video/BV1vqYEz1ECi/?t=503) | 赵云说听得见百米外的箭声，问题出在他量距离的单位上。折棒：“百米之外，赵云你这个单位用的真牛逼，你有没有意识到你是东汉的人呢？” |
 | 163 | 可别逼我使出无情剑来 | [09:28](https://www.bilibili.com/video/BV1RXHCzHETu/?t=568) | [09:37](https://www.bilibili.com/video/BV1RXHCzHETu/?t=577) | 刘备劝夫人别动刀剑，刚说自己剑法当世一流，又报出一招“无情剑”。折棒原以为他使的是仁义双剑，没想到还藏了这么一手。 |
-| 165 | 我打了一辈子仗，就不能享受享受吗？主公喜欢这样的生活，赵云受不了 | [05:49](https://www.bilibili.com/video/BV1ZbpEzREKm/?t=349) | [06:06](https://www.bilibili.com/video/BV1ZbpEzREKm/?t=366) | 刘备问打了一辈子仗还不能享受享受吗，赵云却说自己待不下去了。折棒：“你看刚才刘备在里面花天酒地，赵云在外面站着看门，那可不是待不下去吗？” |
 | 165 | 接着奏乐，接着舞 | [07:06](https://www.bilibili.com/video/BV1ZbpEzREKm/?t=426) | [07:18](https://www.bilibili.com/video/BV1ZbpEzREKm/?t=438) | 赵云苦劝刘备别再沉迷享乐，刘备叫人把他赶出去，转头吩咐“接着奏乐，接着舞”。折棒说他明知这是周瑜的计，偏就喜欢这种计策。 |
 | 166 | 那他现在就发兵去救我大哥呀！我看你是舍不得这张帅案吧 | [20:02](https://www.bilibili.com/video/BV1RxpqzzEde/?t=1202) | [20:22](https://www.bilibili.com/video/BV1RxpqzzEde/?t=1222) | 张飞怀疑诸葛亮不救刘备是舍不得兵权。说到“舍不得这张帅案”，他真把帅案给掀了。 |
 | 171 | 请你们立刻起兵去取西川。也罢，我们遵命便是，五年之内我们必取西川 | [11:23](https://www.bilibili.com/video/BV1NJnhzYEwq/?t=683) | [11:42](https://www.bilibili.com/video/BV1NJnhzYEwq/?t=702) | 鲁肃传话，要刘备“立刻”起兵取西川。诸葛亮满口答应，转头就给自己留了五年。折棒特意把“立刻”又念了一遍。 |
@@ -206,7 +205,6 @@
 | 234 | 四六征税，三丁抽一 | [16:13](https://www.bilibili.com/video/BV1Da6ABbEms/?t=973) | [16:31](https://www.bilibili.com/video/BV1Da6ABbEms/?t=991) | 粮食要四六分，三个壮丁还得抽走一个。折棒听完这套治蜀办法就问，这么急着把蜀中百姓的家底榨干吗？ |
 | 235 | 都两坛子了，不能再喝了。拿酒来，拿酒来！ | [06:11](https://www.bilibili.com/video/BV1cy6HBPE6a/?t=371) | [06:18](https://www.bilibili.com/video/BV1cy6HBPE6a/?t=378) | 张飞喝了两坛还要酒，拦酒的又是那张熟面孔。折棒：“制式大营，龙套哥，经典台词。” |
 | 239 | 既不攻蜀，也不救吴 | [17:07](https://www.bilibili.com/video/BV18ncPzEER6/?t=1027) | [17:15](https://www.bilibili.com/video/BV18ncPzEER6/?t=1035) | 蜀军正在打吴，魏国若出兵攻蜀，正好替吴解围。“攻蜀”和“救吴”明明可以是同一件事，怎么给列成了两件？ |
-| 241 | 老夫六岁习射，百步穿杨，从来都是我射人，岂有人射我 | [18:06](https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=1086) | [18:16](https://www.bilibili.com/video/BV1Ptc3zoEGk/?t=1096) | 黄忠六岁习射，最得意的就是百步穿杨。如今箭都射到自己身上了，他还在问“岂有人射我”。 |
 | 244 | 孙权并不会打仗，凡战必败，但是他有一条好处，就是有知人之明 | [04:53](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=293) | [04:58](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=298) | 诸葛亮刚说孙权凡战必败，转头又夸他有知人之明。好在孙权还知道自己打不赢时该找谁来打。 |
 | 244 | 打仗的门法千奇百怪 | [09:23](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=563) | [09:42](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=582) | 孙权想说陆逊用兵灵活，力排众议不肯换将。说“千变万化”还像在夸人，说成“千奇百怪”，听着怎么也嫌陆逊打法古怪？ |
 | 244 | 你心中有气，对吗？不错，我气冲斗牛 | [13:18](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=798) | [13:48](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=828) | 陆逊问傅骏心里是不是有气，傅骏一开口就气冲斗牛。折棒听见熟词，想起的却是三国杀里朱治的那句台词。 |
@@ -247,7 +245,6 @@
 | 276 | 全军冲杀蜀军战营，直奔诸葛亮四轮车 | [08:50](https://www.bilibili.com/video/BV1jroTBoEQy/?t=530) | [08:58](https://www.bilibili.com/video/BV1jroTBoEQy/?t=538) | 上回诸葛亮劝司马懿归降，说要赏他一辆四轮车。这回魏军冲营，军令干脆把车点成了目标。 |
 | 278 | 不是还有我吗？我就不相信我比诸葛亮差 | [15:36](https://www.bilibili.com/video/BV1L9o1BAEti/?t=936) | [15:40](https://www.bilibili.com/video/BV1L9o1BAEti/?t=940) | 李严安慰人说还有自己，紧接着就强调自己不比诸葛亮差。折棒：“你这取而代之的意思都写脸上了。” |
 | 280 | 那我们的北伐就结束了 | [00:50](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=50) | [00:57](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=57) | 说到魏延的两万精骑可能被司马懿围歼，蜀军这边来了句“那我们的北伐就结束了”。折棒：“怎么听着像是打比赛、打游戏似的？” |
-| 280 | 大都督大而勇，智而壮 | [13:37](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=817) | [14:14](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=854) | 杨仪说司马懿“大而勇，智而壮”。折棒把四个字拆开，夸大都督勇、智都好懂，大都督“大”是什么意思，“壮”又是什么意思？ |
 | 284 | 好火啊，比夷陵之火还好啊 | [11:54](https://www.bilibili.com/video/BV14gRRBiETx/?t=714) | [12:08](https://www.bilibili.com/video/BV14gRRBiETx/?t=728) | 诸葛亮在上方谷放火烧司马懿，夸一句好火还不够，得说比夷陵那把还好。夷陵烧的可是你家主公刘备，怎么也算好火了？ |
 | 285 | 大魏合唱团：风萧萧兮易水寒，壮士一去兮不复还 | [00:24](https://www.bilibili.com/video/BV1CY5t6sENm/?t=24) | [00:24](https://www.bilibili.com/video/BV1CY5t6sENm/?t=24) | 上方谷危急关头，魏军将士齐唱“风萧萧兮易水寒”。折棒看司马懿像是一下控制了全军的心神，现场组了个大魏合唱团。 |
 | 287 | 烧毁了所有栈道 | [09:47](https://www.bilibili.com/video/BV17f5i6zEWA/?t=587) | [10:02](https://www.bilibili.com/video/BV17f5i6zEWA/?t=602) | 魏军拿蜀军退回汉中后“烧毁了所有栈道”来判断诸葛亮已死。折棒先惦记起下回出山的路。折棒：“不北伐啦？” |
