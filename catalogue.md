@@ -1,6 +1,6 @@
 # 新三国梗库 · 分期目录
 
-共 223 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
+共 224 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
 
 [查看两轨原文](index.tsv) · [复用线索](reuses.tsv) · [收录规则](README.md)
 
@@ -246,6 +246,7 @@
 | 276 | 全军冲杀蜀军战营，直奔诸葛亮四轮车 | [08:50](https://www.bilibili.com/video/BV1jroTBoEQy/?t=530) | [08:58](https://www.bilibili.com/video/BV1jroTBoEQy/?t=538) | 上回诸葛亮劝司马懿归降，说要赏他一辆四轮车。这回魏军冲营，军令干脆把车点成了目标。 |
 | 278 | 不是还有我吗？我就不相信我比诸葛亮差 | [15:36](https://www.bilibili.com/video/BV1L9o1BAEti/?t=936) | [15:40](https://www.bilibili.com/video/BV1L9o1BAEti/?t=940) | 李严安慰人说还有自己，紧接着就强调自己不比诸葛亮差。折棒：“你这取而代之的意思都写脸上了。” |
 | 280 | 那我们的北伐就结束了 | [00:50](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=50) | [00:57](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=57) | 说到魏延的两万精骑可能被司马懿围歼，蜀军这边来了句“那我们的北伐就结束了”。折棒：“怎么听着像是打比赛、打游戏似的？” |
+| 280 | 大都督大而勇，智而壮 | [13:32](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=812) | [14:14](https://www.bilibili.com/video/BV1tDR3BJEWz/?t=854) | 大都督智、大都督勇，这我还能接受。大都督大是什么意思？大都督壮又是什么意思？ |
 | 284 | 好火啊，比夷陵之火还好啊 | [11:54](https://www.bilibili.com/video/BV14gRRBiETx/?t=714) | [12:08](https://www.bilibili.com/video/BV14gRRBiETx/?t=728) | 诸葛亮在上方谷放火烧司马懿，夸一句好火还不够，得说比夷陵那把还好。夷陵烧的可是你家主公刘备，怎么也算好火了？ |
 | 285 | 大魏合唱团：风萧萧兮易水寒，壮士一去兮不复还 | [00:24](https://www.bilibili.com/video/BV1CY5t6sENm/?t=24) | [00:24](https://www.bilibili.com/video/BV1CY5t6sENm/?t=24) | 上方谷危急关头，魏军将士齐唱“风萧萧兮易水寒”。折棒看司马懿像是一下控制了全军的心神，现场组了个大魏合唱团。 |
 | 287 | 烧毁了所有栈道 | [09:47](https://www.bilibili.com/video/BV17f5i6zEWA/?t=587) | [10:02](https://www.bilibili.com/video/BV17f5i6zEWA/?t=602) | 魏军拿蜀军退回汉中后“烧毁了所有栈道”来判断诸葛亮已死。折棒先惦记起下回出山的路。折棒：“不北伐啦？” |
