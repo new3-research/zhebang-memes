@@ -1,6 +1,6 @@
 # 新三国梗库 · 分期目录
 
-共 222 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
+共 223 条。点击时间回看台词或折棒点评。仅有解说出处的条目在原片栏标为“—”。
 
 [查看两轨原文](index.tsv) · [复用线索](reuses.tsv) · [收录规则](README.md)
 
@@ -145,6 +145,7 @@
 | 158 | 这江东到底你是主，还是我是主 | [21:58](https://www.bilibili.com/video/BV1j5hzzNEsj/?t=1318) | [22:07](https://www.bilibili.com/video/BV1j5hzzNEsj/?t=1327) | 孙权才是江东之主，周瑜用兵却能自己做主。两人争到最后，孙权居然得向周瑜确认一下，江东到底谁说了算？ |
 | 162 | 能听到百米之外的羽箭之音 | [08:18](https://www.bilibili.com/video/BV1vqYEz1ECi/?t=498) | [08:23](https://www.bilibili.com/video/BV1vqYEz1ECi/?t=503) | 赵云说听得见百米外的箭声，问题出在他量距离的单位上。折棒：“百米之外，赵云你这个单位用的真牛逼，你有没有意识到你是东汉的人呢？” |
 | 163 | 可别逼我使出无情剑来 | [09:28](https://www.bilibili.com/video/BV1RXHCzHETu/?t=568) | [09:37](https://www.bilibili.com/video/BV1RXHCzHETu/?t=577) | 刘备劝夫人别动刀剑，刚说自己剑法当世一流，又报出一招“无情剑”。折棒原以为他使的是仁义双剑，没想到还藏了这么一手。 |
+| 165 | 我打了一辈子仗，就不能享受享受吗？主公喜欢这样的生活，赵云受不了 | [05:49](https://www.bilibili.com/video/BV1ZbpEzREKm/?t=349) | [06:06](https://www.bilibili.com/video/BV1ZbpEzREKm/?t=366) | 刘备问打了一辈子仗还不能享受享受吗，赵云却说自己待不下去了。折棒：“你看刚才刘备在里面花天酒地，赵云在外面站着看门，那可不是待不下去吗？” |
 | 165 | 接着奏乐，接着舞 | [07:06](https://www.bilibili.com/video/BV1ZbpEzREKm/?t=426) | [07:18](https://www.bilibili.com/video/BV1ZbpEzREKm/?t=438) | 赵云苦劝刘备别再沉迷享乐，刘备叫人把他赶出去，转头吩咐“接着奏乐，接着舞”。折棒说他明知这是周瑜的计，偏就喜欢这种计策。 |
 | 166 | 那他现在就发兵去救我大哥呀！我看你是舍不得这张帅案吧 | [20:02](https://www.bilibili.com/video/BV1RxpqzzEde/?t=1202) | [20:22](https://www.bilibili.com/video/BV1RxpqzzEde/?t=1222) | 张飞怀疑诸葛亮不救刘备是舍不得兵权。说到“舍不得这张帅案”，他真把帅案给掀了。 |
 | 171 | 请你们立刻起兵去取西川。也罢，我们遵命便是，五年之内我们必取西川 | [11:23](https://www.bilibili.com/video/BV1NJnhzYEwq/?t=683) | [11:42](https://www.bilibili.com/video/BV1NJnhzYEwq/?t=702) | 鲁肃传话，要刘备“立刻”起兵取西川。诸葛亮满口答应，转头就给自己留了五年。折棒特意把“立刻”又念了一遍。 |
